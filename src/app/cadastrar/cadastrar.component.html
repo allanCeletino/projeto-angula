@@ -8,32 +8,32 @@
  
                     <div class="from-group">
                         <label for="nome">Nome</label>
-                        <input type="text" class="form-control" name="nome" id="nome" placeholder="Seu nome">
+                        <input [(ngmodel)]="user.nome" type="text" class="form-control" name="nome" id="nome" placeholder="Seu nome">
                     </div>
  
                     <div class="form-group">
                         <label for="usuario">Usuário</label>
-                        <input type="text" class="form-control" name="usuario" id="usuario" placeholder="seu usuario">
+                        <input [(ngModel)]="user.usuario" type="text" class="form-control" name="usuario" id="usuario" placeholder="seu usuario">
                     </div>
  
                     <div class="form-group">
                         <label for="foto">link da Foto</label>
-                        <input type="text" class="form-control" name="foto" id="foto" placeholder="Sua foto">
+                        <input [(ngmodel)]="user.foto" type="text" class="form-control" name="foto" id="foto" placeholder="Sua foto">
                     </div>
 
                     <div class="form-group">
                         <label for="senha">Senha</label>
-                        <input type="password" class="form-control" name="senha" id="senha" placeholder="Digite sua Senha">
+                        <input [(ngModel)]="user.senha" type="password" class="form-control" name="senha" id="senha" placeholder="Digite sua Senha">
                     </div>
 
                     <div class="form-group">
                         <label for="confirmSenha">Confirmar Senha</label>
-                        <input type="password" class="form-control" nome="confirmSenha" id="confirmSenha" placeholder="Confirme sua senha">
+                        <input (input)="confirmSenha(event: $event)" type="password" class="form-control" nome="confirmSenha" id="confirmSenha" placeholder="Confirme sua senha">
                     </div>
 
                     <div class="form-group">
                         <label for="tipo"> Tipo de ususario </label>
-                        <select name="tipo" id="tipo" class="form-control">
+                        <select (chabnge)="tipoUSer(event: $event)"  name="tipo" id="tipo" class="form-control">
                             <option>selecione o tipo de usuario</option>
                             <option value="normal"> Normal</option>
                             <option value="adm">Adminitador</option>
