@@ -1,25 +1,25 @@
 <div class="container-fluid">
     <div class="row d-flex align-items-center">
         <div class="col-md-6">
-            <div class="row d-flex justify-content-center">
+            <div class="row d-flex justify-content-center">  <!-- 1. justify-content-center -->
                 <div class="col-md-6">
-                    <h1 class="text-center mb-3"> Entrar</h1>
+                    <h1 class="text-center mb-3">Entrar</h1>
                     <div class="form-group">
-                        <label for="usuario">Usuario</label>
-                        <input [(ngModel)]="userLogin.usuario" type="text" name="usuario" id="usuario" class="form-control " placeholder="seu usuario">
+                        <label for="usuario">Usuário</label>
+                        <input [(ngModel)]="userLogin.usuario" type="text" name="usuario" id="usuario" class="form-control" placeholder="Seu usuario">       
                     </div>
 
                     <div class="form-group">
                         <label for="senha">Senha</label>
-                        <input [(ngModel)]="UserLogin.senha" type="text" name="senha" id="senha" class="form-control" placeholder="seu senha">
+                        <input [(ngModel)]="userLogin.senha" type="password" name="senha" id="senha" class="form-control" placeholder="Sua Senha"> <!-- 2. type="password" -->
                     </div>
 
                     <div class="d-flex justify-content-center">
-                        <button type="submit" class="btn btn-success" (click)='entrar()'>Entrar</button>
+                        <button type="submit" class="btn btn-success" (click)="entrar()">Entrar</button> <!-- 3. espaço antes do (click) -->
                     </div>
                     <hr class="mt-5 mb-5">
                     <p class="text-center">
-                        Não tem uma conta? <a routerLink="/cadastrar">Cadastrar-se</a>
+                        Não tem uma conta?  <a routerLink="/cadastrar"> Cadastre-se</a>
                     </p>
                 </div>
             </div>

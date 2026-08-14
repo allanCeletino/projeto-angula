@@ -1,5 +1,5 @@
 import{Postagem} from './Postagem'
-export class USerLogin{
+export class UserLogin{
     public id:number
     public nome: string 
     public usuario: string
