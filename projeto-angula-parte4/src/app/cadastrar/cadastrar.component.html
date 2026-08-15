@@ -1,0 +1,130 @@
+<div class="container-fluid">
+    <div class="row">
+
+        <div class="col-md-6" id="img-bg"></div>
+
+        <div class="col-md-6 mt-5 mb-5">
+
+            <div class="row d-flex justify-content-center">
+
+                <div class="col-md-10">
+
+                    <h1 class="text-center">Cadastro</h1>
+
+                    <!-- NOME -->
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+
+                        <input
+                            [(ngModel)]="user.nome"
+                            type="text"
+                            class="form-control"
+                            name="nome"
+                            id="nome"
+                            placeholder="Seu nome">
+                    </div>
+
+                    <!-- USUÁRIO -->
+                    <div class="form-group">
+                        <label for="usuario">Usuário</label>
+
+                        <input
+                            [(ngModel)]="user.usuario"
+                            type="text"
+                            class="form-control"
+                            name="usuario"
+                            id="usuario"
+                            placeholder="Seu usuário">
+                    </div>
+
+                    <!-- FOTO -->
+                    <div class="form-group">
+                        <label for="foto">Link da Foto</label>
+
+                        <input
+                            [(ngModel)]="user.foto"
+                            type="text"
+                            class="form-control"
+                            name="foto"
+                            id="foto"
+                            placeholder="Sua foto">
+                    </div>
+
+                    <!-- SENHA -->
+                    <div class="form-group">
+                        <label for="senha">Senha</label>
+
+                        <input
+                            [(ngModel)]="user.senha"
+                            type="password"
+                            class="form-control"
+                            name="senha"
+                            id="senha"
+                            placeholder="Digite sua senha">
+                    </div>
+
+                    <!-- CONFIRMAR SENHA -->
+                    <div class="form-group">
+                        <label for="confirmSenha">Confirmar Senha</label>
+
+                        <input
+                            [(ngModel)]="confirmarSenha"
+                            type="password"
+                            class="form-control"
+                            name="confirmSenha"
+                            id="confirmSenha"
+                            placeholder="Confirme sua senha">
+                    </div>
+
+                    <!-- TIPO DE USUÁRIO -->
+                    <div class="form-group">
+                        <label for="tipo">Tipo de Usuário</label>
+
+                        <select
+                            [(ngModel)]="user.tipo"
+                            name="tipo"
+                            id="tipo"
+                            class="form-control">
+
+                            <option value="">
+                                Selecione um tipo de usuário
+                            </option>
+
+                            <option value="normal">
+                                Normal
+                            </option>
+
+                            <option value="adm">
+                                Administrador
+                            </option>
+
+                        </select>
+                    </div>
+
+                    <!-- BOTÕES -->
+                    <div class="d-flex justify-content-center">
+
+                        <button
+                            routerLink="/entrar"
+                            type="button"
+                            class="btn btn-danger mr-4">
+                            Cancelar
+                        </button>
+
+                        <button
+                            (click)="cadastrar()"
+                            type="button"
+                            class="btn btn-success">
+                            Cadastrar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
