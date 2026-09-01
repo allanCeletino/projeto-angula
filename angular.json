@@ -1,12 +1,12 @@
 {
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "cli": {
-    "analytics": "4d52179f-f6fd-4795-a521-be98713dc9b0"
+    "analytics": "c6cfe0e2-3514-4b93-96d0-ceaacc7b7f0e"
   },
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "BlogPessoal": {
+    "blogPessoal": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:application": {
@@ -20,7 +20,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:browser",
           "options": {
-            "outputPath": "dist/BlogPessoal",
+            "outputPath": "dist/blogPessoal",
             "index": "src/index.html",
             "main": "src/main.ts",
             "polyfills": "src/polyfills.ts",
@@ -73,18 +73,18 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "options": {
-            "browserTarget": "BlogPessoal:build"
+            "browserTarget": "blogPessoal:build"
           },
           "configurations": {
             "production": {
-              "browserTarget": "BlogPessoal:build:production"
+              "browserTarget": "blogPessoal:build:production"
             }
           }
         },
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "BlogPessoal:build"
+            "browserTarget": "blogPessoal:build"
           }
         },
         "test": {
@@ -121,16 +121,16 @@
           "builder": "@angular-devkit/build-angular:protractor",
           "options": {
             "protractorConfig": "e2e/protractor.conf.js",
-            "devServerTarget": "BlogPessoal:serve"
+            "devServerTarget": "blogPessoal:serve"
           },
           "configurations": {
             "production": {
-              "devServerTarget": "BlogPessoal:serve:production"
+              "devServerTarget": "blogPessoal:serve:production"
             }
           }
         }
       }
     }
   },
-  "defaultProject": "BlogPessoal"
+  "defaultProject": "blogPessoal"
 }

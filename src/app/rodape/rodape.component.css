@@ -9,7 +9,7 @@ ul.social-network li{
 }
 .fa{
     font-size: 50pt;
-    color:white;
+    color: white;
     padding: 10px;
 }
 .fa-facebook-square:hover{
@@ -19,5 +19,5 @@ ul.social-network li{
     color: #c13584;
 }
 .fa-linkedin-square:hover{
-    color: #0072b1;
+    color:#0072b1;
 }
